@@ -1,6 +1,6 @@
 cask "kagami" do
-  version "0.1.0"
-  sha256 "27abb9692b5fdc978f3e8cd7940cf1df3ff08a630971d0dbc82a821a60bccfda"
+  version "0.1.1"
+  sha256 "a2db8c1e219997f999a41f6e63b7877f10d08e43dcb3764fbb816edb6ed0125c"
 
   url "https://github.com/akioruri/kagami/releases/download/v#{version}/Kagami-#{version}.dmg"
   name "Kagami"
